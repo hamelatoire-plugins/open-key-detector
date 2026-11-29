@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Key Detector: a free key and scale detector plugin</title>
+  <meta name="description" content="A free, open-source plugin that finds the key and scale of a sample, a track or a full mix, in VST3 and CLAP formats for Windows, macOS and Linux, and as an Audio Unit on macOS.">
+  <meta property="og:title" content="Open Key Detector">
+  <meta property="og:description" content="A free, open-source plugin that finds the key and scale of a sample, a track or a full mix, in VST3 and CLAP formats for Windows, macOS and Linux, and as an Audio Unit on macOS.">
+  <meta property="og:image" content="screenshots/plugin.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>Open Key Detector</a>
+    <nav>
+      <a class="hub" href="https://hamelatoire-plugins.github.io/">&larr; All plugins</a>
+      <a href="#features">Features</a>
+      <a href="#download">Download</a>
+      <a href="https://github.com/hamelatoire-plugins/open-key-detector">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <h1>Open Key Detector</h1>
+        <p class="lede">A free plugin that tells you what key your music is in. Play a sample,
+          a track or the whole mix through it, and it names the key and scale, the relative key,
+          the alternatives and the tuning.</p>
+        <ul class="tags">
+          <li>VST3</li>
+          <li>CLAP</li>
+          <li>Audio Unit</li>
+          <li>Windows</li>
+          <li>macOS</li>
+          <li>Linux</li>
+          <li>Free and open source (GPL)</li>
+        </ul>
+        <div class="actions">
+          <a class="button primary" href="#download">Download</a>
+          <a class="button" href="https://github.com/hamelatoire-plugins/open-key-detector">Source on GitHub</a>
+        </div>
+      </div>
+      <figure class="shot">
+        <img src="screenshots/plugin.png" width="1326" height="767"
+             alt="The key detector showing A minor, its relative key, three alternatives, the notes heard and a circle of fifths">
+        <figcaption>A minor, settled, with the alternatives and the notes heard</figcaption>
+      </figure>
+    </div>
+
+    <section id="features">
+      <div class="wrap">
+        <h2>What it does</h2>
+        <p class="sub">Listens to your music, and leaves the signal alone.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Key and scale</h3>
+            <p>Names the key within a couple of seconds of music, then keeps refining until it
+              settles. A first guess shows dimmed until it has heard enough.</p>
+          </div>
+          <div class="card">
+            <h3>Relative key and wheel code</h3>
+            <p>Shows the relative major or minor, and each key's code on the wheel DJs use for
+              harmonic mixing, such as 8A for A&nbsp;minor.</p>
+          </div>
+          <div class="card">
+            <h3>Alternatives</h3>
+            <p>The three next-best keys and how close each came, and whether the result is
+              clear or the music sits between two keys.</p>
+          </div>
+          <div class="card">
+            <h3>Circle of fifths</h3>
+            <p>All 24 keys around the circle, majors outside and their relative minors inside,
+              lit by how well each matches.</p>
+          </div>
+          <div class="card">
+            <h3>Notes heard</h3>
+            <p>How much of each of the twelve notes the music has, with the key's scale lit up
+              and a marker for what's playing now.</p>
+          </div>
+          <div class="card">
+            <h3>Tuning</h3>
+            <p>Finds how far the music is tuned from A&nbsp;=&nbsp;440&nbsp;Hz, up to a
+              quarter-tone either way, so sharp or flat recordings still get the right key.</p>
+          </div>
+          <div class="card">
+            <h3>Window and profile</h3>
+            <p>Judge the key on the last 5 seconds to follow key changes, or on the whole track.
+              Pick a profile for pop and electronic or classical music.</p>
+          </div>
+          <div class="card">
+            <h3>Hold, reset and copy</h3>
+            <p>Keep the result, start over for the next song, or copy the key to paste into a
+              track name or a tuner. It listens even with its window closed.</p>
+          </div>
+          <div class="card">
+            <h3>Free, for good</h3>
+            <p>Licensed GPL-3.0-or-later. Read it, build it, change it.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="formats">
+      <div class="wrap">
+        <h2>Formats</h2>
+        <p class="sub">All three formats run the same detector.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>VST3</h3>
+            <p>For most DAWs: Ableton Live, Cubase, Studio One, Reaper, FL Studio, Bitwig and more.</p>
+          </div>
+          <div class="card">
+            <h3>CLAP</h3>
+            <p>For DAWs with CLAP support, such as Bitwig, Reaper and Studio One.</p>
+          </div>
+          <div class="card">
+            <h3>Audio Unit</h3>
+            <p>For Logic Pro and GarageBand on macOS, which only load Audio Units.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download">
+      <div class="wrap">
+        <h2>Download</h2>
+        <p class="sub">Every download comes from the
+          <a href="https://github.com/hamelatoire-plugins/open-key-detector/releases/latest">latest release on GitHub</a>.</p>
+
+        <!--
+          Each link with data-asset points at releases/latest/download/<asset>, so it works with
+          no script. download.js checks the latest release: if there isn't one, the links fall
+          back to the releases page; if there is, links to files it doesn't have are hidden, and
+          links with data-asset-pattern (file names that carry the version) are filled in.
+          A link with data-fallback stays, pointing at the latest release page, when the file
+          isn't found.
+        -->
+        <div class="grid">
+          <div class="card platform">
+            <h3>Windows <small>64-bit</small></h3>
+            <ul class="files">
+              <li>
+                <a data-asset-pattern="-windows-setup\.exe$" data-fallback
+                   href="https://github.com/hamelatoire-plugins/open-key-detector/releases/latest">
+                  <strong>Installer</strong><span>Installs the VST3 and CLAP plugins</span></a>
+              </li>
+              <li>
+                <a data-asset="open-key-detector-plugins-windows.zip"
+                   href="https://github.com/hamelatoire-plugins/open-key-detector/releases/latest/download/open-key-detector-plugins-windows.zip">
+                  <strong>VST3 and CLAP</strong><span>open-key-detector-plugins-windows.zip</span></a>
+              </li>
+            </ul>
+          </div>
+          <div class="card platform">
+            <h3>macOS <small>Apple Silicon and Intel</small></h3>
+            <ul class="files">
+              <li>
+                <a data-asset="open-key-detector-plugins-macos-universal.zip"
+                   href="https://github.com/hamelatoire-plugins/open-key-detector/releases/latest/download/open-key-detector-plugins-macos-universal.zip">
+                  <strong>VST3, CLAP and Audio Unit</strong><span>open-key-detector-plugins-macos-universal.zip</span></a>
+              </li>
+            </ul>
+          </div>
+          <div class="card platform">
+            <h3>Linux <small>x86-64</small></h3>
+            <ul class="files">
+              <li>
+                <a data-asset="open-key-detector-plugins-linux.zip"
+                   href="https://github.com/hamelatoire-plugins/open-key-detector/releases/latest/download/open-key-detector-plugins-linux.zip">
+                  <strong>VST3 and CLAP</strong><span>open-key-detector-plugins-linux.zip</span></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="release-note" id="release-note">Can't find your file? See
+          <a href="https://github.com/hamelatoire-plugins/open-key-detector/releases">all releases</a>.</p>
+
+        <div class="install">
+          <h3>Installing the plugins</h3>
+          <p>On Windows, the installer puts the plugins in the right folders for you. Otherwise,
+            unzip and copy the <code>.vst3</code> and <code>.clap</code> bundles into your plugin
+            folders, then rescan plugins in your DAW. On macOS, the Audio Unit
+            (<code>.component</code>) goes in <code>~/Library/Audio/Plug-Ins/Components</code>.</p>
+          <table>
+            <thead>
+              <tr><th>System</th><th>VST3</th><th>CLAP</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Windows</td><td><code>C:\Program Files\Common Files\VST3</code></td><td><code>C:\Program Files\Common Files\CLAP</code></td></tr>
+              <tr><td>macOS</td><td><code>~/Library/Audio/Plug-Ins/VST3</code></td><td><code>~/Library/Audio/Plug-Ins/CLAP</code></td></tr>
+              <tr><td>Linux</td><td><code>~/.vst3</code></td><td><code>~/.clap</code></td></tr>
+            </tbody>
+          </table>
+          <p>The macOS builds aren't signed, so macOS blocks them at first. After copying them,
+            clear the quarantine flag with <code>xattr -dr com.apple.quarantine</code> on each
+            bundle.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      Open Key Detector is free software under the
+      <a href="https://github.com/hamelatoire-plugins/open-key-detector/blob/main/COPYING">GPL-3.0-or-later</a>.
+      Source, issues and build instructions are on
+      <a href="https://github.com/hamelatoire-plugins/open-key-detector">GitHub</a>.
+      It's one of the free <a href="https://hamelatoire-plugins.github.io/">Hamelatoire audio plugins</a>.
+      VST is a trademark of Steinberg Media Technologies GmbH.
+    </div>
+  </footer>
+
+  <script src="download.js" defer></script>
+</body>
+</html>
