@@ -7,6 +7,7 @@ A plugin that listens to a track or a mix and names its key and scale (VST3 and 
 - `src/chroma.rs` runs on the audio thread: an FFT ten times a second, its peaks from 55 Hz to 5 kHz added up in 120 bins around the octave (10 cents each), faded by the Window (ADR 0003).
 - `src/key.rs` runs in the editor: it finds the tuning from the fine bins, folds them into 12 pitch classes and correlates them with 24 rotated key profiles (ADR 0004, ADR 0005).
 - `src/editor.rs` draws the key, the runners-up, the notes heard and a circle of fifths.
+- `installer/`: the Windows wizard (`windows/`, ADR 0009) and the Linux packages (`linux/build.sh`: .deb, .rpm and Arch, system-wide, ADR 0012).
 
 ## Commands
 
@@ -22,7 +23,7 @@ Check changes to the editor in a host or the standalone, since the tests only co
 
 - **Real-time safe `process`:** the FFT runs on the audio thread and keeps running with the editor closed (ADR 0006). Allocate every buffer when the sample rate is set, and only ever `try_lock` the shared chroma there. `assert_process_allocs` fails debug builds that allocate in `process`, so test with a debug build after touching that path.
 - **Only Reset forgets:** hosts call `Plugin::reset()` whenever playback restarts, so it must not clear what was heard (ADR 0006).
-- **Saved identities are permanent:** hosts save the parameter `#[id]`s, the `Profile` variant `#[id]`s, `CLAP_ID`, `VST3_CLASS_ID`, the AU's manufacturer and subtype codes in `au/CMakeLists.txt` (ADR 0010), the installer's `AppId` (ADR 0009) and the macOS package identifiers (ADR 0011). Renaming one breaks every saved session or install, so add new ones beside the old ones.
+- **Saved identities are permanent:** hosts save the parameter `#[id]`s, the `Profile` variant `#[id]`s, `CLAP_ID`, `VST3_CLASS_ID`, the AU's manufacturer and subtype codes in `au/CMakeLists.txt` (ADR 0010), the installer's `AppId` (ADR 0009) and the macOS package identifiers (ADR 0011) and the Linux package names (ADR 0012). Renaming one breaks every saved session or install, so add new ones beside the old ones.
 - **GPL-3.0-or-later:** the project's licence (ADR 0002). A new dependency needs a GPL-compatible licence.
 
 ## Pull requests
